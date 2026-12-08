@@ -15,6 +15,8 @@
 
 ## <img src="media/icons/user.svg" width="26" height="26" align="absmiddle" alt="" /> About Me
 
+<img src="media/art/coder-girl.svg" align="right" width="240" alt="Original anime-style illustration of a girl with headphones coding on a laptop" />
+
 <img src="media/icons/cap.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; IT student who loves turning ideas into real projects<br/>
 <img src="media/icons/bot.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Experimenting with AI tools, local assistants, and custom models<br/>
 <img src="media/icons/code.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Building apps: POS systems, booking tools, portfolios, and more<br/>
