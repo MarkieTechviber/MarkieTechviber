@@ -28,6 +28,10 @@
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,c,git,github,vercel,railway&theme=light" alt="skills" />
 
+<br/>
+
+<img src="media/badges/kathie.svg" alt="Kathie, AI pair programmer" height="40" />
+
 </div>
 
 ---
