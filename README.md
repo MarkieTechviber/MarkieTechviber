@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:451a03,50:b45309,100:fcd34d&height=200&section=header&text=Hi%2C%20I'm%20Markie!&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20AI%20Tinkerer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:451a03,50:b45309,100:fcd34d&height=200&section=header&text=Hi%2C%20I'm%20Markie!&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%2C%20builder%2C%20AI%20tinkerer&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://github.com/MarkieTechviber">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=f59e0b&center=true&vCenter=true&width=560&lines=BSIT+Student+%26+Developer;Building+POS+and+booking+systems;Building+my+own+AI+things;Always+learning%2C+always+shipping" alt="Typing SVG" />
@@ -15,10 +15,10 @@
 
 ## <img src="media/icons/user.svg" width="26" height="26" align="absmiddle" alt="" /> About Me
 
-- <img src="media/icons/cap.svg" width="20" height="20" align="absmiddle" alt="" /> IT student who loves turning ideas into real projects
-- <img src="media/icons/bot.svg" width="20" height="20" align="absmiddle" alt="" /> Experimenting with AI tools, local assistants, and custom models
-- <img src="media/icons/code.svg" width="20" height="20" align="absmiddle" alt="" /> Building apps: POS systems, booking tools, portfolios, and more
-- <img src="media/icons/heart.svg" width="20" height="20" align="absmiddle" alt="" /> Fun fact: I name my AI projects after people I care about
+<img src="media/icons/cap.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; IT student who loves turning ideas into real projects<br/>
+<img src="media/icons/bot.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Experimenting with AI tools, local assistants, and custom models<br/>
+<img src="media/icons/code.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Building apps: POS systems, booking tools, portfolios, and more<br/>
+<img src="media/icons/heart.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Fun fact: I name my AI projects after people I care about<br/>
 
 ---
 
@@ -55,18 +55,18 @@
 
 ## <img src="media/icons/chart.svg" width="26" height="26" align="absmiddle" alt="" /> GitHub Stats
 
-<img src="media/stats/overview.svg" alt="23 public repositories, 14 languages, 344 contributions, 6 day longest streak, and language breakdown" width="100%" />
+<img src="media/stats/summary.svg" alt="23 public repositories, 14 languages, 344 contributions, 6 day longest streak, and language breakdown" width="100%" />
 
 ---
 
 ## <img src="media/icons/pin.svg" width="26" height="26" align="absmiddle" alt="" /> Featured Projects
 
-<a href="https://github.com/MarkieTechviber/amaya"><img src="media/work/01.svg" alt="amaya" width="100%" /></a>
-<a href="https://github.com/MarkieTechviber/Real-Quick-POS"><img src="media/work/02.svg" alt="Real-Quick-POS" width="100%" /></a>
-<a href="https://github.com/MarkieTechviber/BOOKING-AMO"><img src="media/work/03.svg" alt="BOOKING-AMO" width="100%" /></a>
-<a href="https://github.com/MarkieTechviber/BrainDeck"><img src="media/work/04.svg" alt="BrainDeck" width="100%" /></a>
-<a href="https://github.com/MarkieTechviber/Hazy-AI-Personalized-Local-Assistant"><img src="media/work/05.svg" alt="Hazy" width="100%" /></a>
-<a href="https://github.com/MarkieTechviber/TO-DO-LIST-FOR-BEGGINER"><img src="media/work/06.svg" alt="TO-DO-LIST-FOR-BEGGINER" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/amaya"><img src="media/projects/amaya.svg" alt="amaya" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/Real-Quick-POS"><img src="media/projects/Real-Quick-POS.svg" alt="Real-Quick-POS" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/BOOKING-AMO"><img src="media/projects/BOOKING-AMO.svg" alt="BOOKING-AMO" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/BrainDeck"><img src="media/projects/BrainDeck.svg" alt="BrainDeck" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/Hazy-AI-Personalized-Local-Assistant"><img src="media/projects/Hazy-AI-Personalized-Local-Assistant.svg" alt="Hazy" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/TO-DO-LIST-FOR-BEGGINER"><img src="media/projects/TO-DO-LIST-FOR-BEGGINER.svg" alt="TO-DO-LIST-FOR-BEGGINER" width="100%" /></a>
 
 ---
 
