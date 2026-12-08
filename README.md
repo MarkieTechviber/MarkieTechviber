@@ -62,12 +62,12 @@
 
 ## <img src="assets/blue/pin.svg" width="26" height="26" align="absmiddle" alt="" /> Featured Projects
 
-<a href="https://github.com/MarkieTechviber/amaya"><img src="assets/projects/01.svg" alt="amaya" width="100%" /></a>
-<a href="https://github.com/MarkieTechviber/Real-Quick-POS"><img src="assets/projects/02.svg" alt="Real-Quick-POS" width="100%" /></a>
-<a href="https://github.com/MarkieTechviber/BOOKING-AMO"><img src="assets/projects/03.svg" alt="BOOKING-AMO" width="100%" /></a>
-<a href="https://github.com/MarkieTechviber/BrainDeck"><img src="assets/projects/04.svg" alt="BrainDeck" width="100%" /></a>
-<a href="https://github.com/MarkieTechviber/Hazy-AI-Personalized-Local-Assistant"><img src="assets/projects/05.svg" alt="Hazy" width="100%" /></a>
-<a href="https://github.com/MarkieTechviber/TO-DO-LIST-FOR-BEGGINER"><img src="assets/projects/06.svg" alt="TO-DO-LIST-FOR-BEGGINER" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/amaya"><img src="assets/work/01.svg" alt="amaya" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/Real-Quick-POS"><img src="assets/work/02.svg" alt="Real-Quick-POS" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/BOOKING-AMO"><img src="assets/work/03.svg" alt="BOOKING-AMO" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/BrainDeck"><img src="assets/work/04.svg" alt="BrainDeck" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/Hazy-AI-Personalized-Local-Assistant"><img src="assets/work/05.svg" alt="Hazy" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/TO-DO-LIST-FOR-BEGGINER"><img src="assets/work/06.svg" alt="TO-DO-LIST-FOR-BEGGINER" width="100%" /></a>
 
 ---
 
