@@ -37,9 +37,7 @@
 
 <div align="center">
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=MarkieTechviber&theme=nord&margin-w=12&margin-h=12&column=7&no-frame=true&no-bg=true" alt="trophies" />
-</a>
+<img src="assets/cards/trophies.svg" alt="achievement badges" width="90%" />
 
 </div>
 
@@ -48,7 +46,7 @@
 | | Achievement |
 |:--:|:--|
 | <img src="assets/blue/star.svg" width="20" height="20" align="absmiddle" alt="" /> | **29 repositories** built and counting |
-| <img src="assets/blue/zap.svg" width="20" height="20" align="absmiddle" alt="" /> | Shipped POS, booking, printing, and mental-wellness apps |
+| <img src="assets/blue/zap.svg" width="20" height="20" align="absmiddle" alt="" /> | Shipped POS, booking, printing, and study apps |
 | <img src="assets/blue/bot.svg" width="20" height="20" align="absmiddle" alt="" /> | Built a custom language model (Insight Sight Kathie) |
 | <img src="assets/blue/video.svg" width="20" height="20" align="absmiddle" alt="" /> | Video editor creating real news graphics and campaign videos |
 | <img src="assets/blue/cpu.svg" width="20" height="20" align="absmiddle" alt="" /> | Experimenting with voice AI, local LLMs, and image-to-3D |
@@ -60,12 +58,11 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MarkieTechviber&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarkieTechviber&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs" />
+<img src="assets/cards/stats.svg" alt="stats" width="49%" />
+<img src="assets/cards/langs.svg" alt="top languages" width="49%" />
 
 <img src="https://streak-stats.demolab.com?user=MarkieTechviber&theme=tokyonight&hide_border=true" alt="streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MarkieTechviber&theme=react-dark&hide_border=true&bg_color=0d1117&color=3b82f6&line=38bdf8&point=ffffff" alt="activity graph" width="100%" />
 
 </div>
 
@@ -75,25 +72,12 @@
 
 <div align="center">
 
-<a href="https://github.com/MarkieTechviber/amaya">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarkieTechviber&repo=amaya&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/MarkieTechviber/Real-Quick-POS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarkieTechviber&repo=Real-Quick-POS&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/MarkieTechviber/MindCare">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarkieTechviber&repo=MindCare&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/MarkieTechviber/BOOKING-AMO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarkieTechviber&repo=BOOKING-AMO&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/MarkieTechviber/Hazy-AI-Personalized-Local-Assistant">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarkieTechviber&repo=Hazy-AI-Personalized-Local-Assistant&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/MarkieTechviber/BrainDeck">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarkieTechviber&repo=BrainDeck&theme=tokyonight&hide_border=true" />
-</a>
-
+<a href="https://github.com/MarkieTechviber/amaya"><img src="assets/cards/amaya.svg" alt="amaya" width="49%" /></a>
+<a href="https://github.com/MarkieTechviber/Real-Quick-POS"><img src="assets/cards/Real-Quick-POS.svg" alt="Real-Quick-POS" width="49%" /></a>
+<a href="https://github.com/MarkieTechviber/MindCare"><img src="assets/cards/MindCare.svg" alt="MindCare" width="49%" /></a>
+<a href="https://github.com/MarkieTechviber/BOOKING-AMO"><img src="assets/cards/BOOKING-AMO.svg" alt="BOOKING-AMO" width="49%" /></a>
+<a href="https://github.com/MarkieTechviber/Hazy-AI-Personalized-Local-Assistant"><img src="assets/cards/Hazy-AI-Personalized-Local-Assistant.svg" alt="Hazy-AI-Personalized-Local-Assistant" width="49%" /></a>
+<a href="https://github.com/MarkieTechviber/BrainDeck"><img src="assets/cards/BrainDeck.svg" alt="BrainDeck" width="49%" /></a>
 </div>
 
 ---
