@@ -1,11 +1,9 @@
-<!-- ✨ Markie's cute profile README ✨ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=200&section=header&text=Hi%2C%20I'm%20Markie!%20%F0%9F%8C%B8&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dev%20%E2%80%A2%20Video%20Editor%20%E2%80%A2%20AI%20Tinkerer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=200&section=header&text=Hi%2C%20I'm%20Markie!&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dev%20%E2%80%A2%20Video%20Editor%20%E2%80%A2%20AI%20Tinkerer&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://github.com/MarkieTechviber">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF7EB6&center=true&vCenter=true&width=560&lines=%F0%9F%8E%AC+Videographer+%26+Editor;%F0%9F%92%BB+BSIT+Student+%26+Builder;%F0%9F%A4%96+Building+my+own+AI+things;%E2%9C%A8+Always+learning%2C+always+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF7EB6&center=true&vCenter=true&width=560&lines=Videographer+%26+Editor;BSIT+Student+%26+Builder;Building+my+own+AI+things;Always+learning%2C+always+shipping" alt="Typing SVG" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=MarkieTechviber&label=Profile%20views&color=ff7eb6&style=for-the-badge" alt="views" />
@@ -15,17 +13,17 @@
 
 ---
 
-## 🌷 About Me
+## <img src="assets/icons/user.svg" width="26" height="26" align="absmiddle" alt="" /> About Me
 
-- 🎬 Videographer and editor on a campus media team
-- 🎓 IT student who loves turning ideas into real projects
-- 🤖 Experimenting with AI video, local assistants, and custom models
-- 🛒 Building apps: POS systems, booking tools, portfolios, and more
-- 💞 Fun fact: I name my AI projects after people I care about
+- <img src="assets/icons/video.svg" width="20" height="20" align="absmiddle" alt="" /> Videographer and editor on a campus media team
+- <img src="assets/icons/cap.svg" width="20" height="20" align="absmiddle" alt="" /> IT student who loves turning ideas into real projects
+- <img src="assets/icons/bot.svg" width="20" height="20" align="absmiddle" alt="" /> Experimenting with AI video, local assistants, and custom models
+- <img src="assets/icons/code.svg" width="20" height="20" align="absmiddle" alt="" /> Building apps: POS systems, booking tools, portfolios, and more
+- <img src="assets/icons/heart.svg" width="20" height="20" align="absmiddle" alt="" /> Fun fact: I name my AI projects after people I care about
 
 ---
 
-## 🧰 Tech Stack
+## <img src="assets/icons/layers.svg" width="26" height="26" align="absmiddle" alt="" /> Tech Stack
 
 <div align="center">
 
@@ -35,7 +33,7 @@
 
 ---
 
-## 🏆 Achievements
+## <img src="assets/icons/trophy.svg" width="26" height="26" align="absmiddle" alt="" /> Achievements
 
 <div align="center">
 
@@ -45,20 +43,20 @@
 
 </div>
 
-### 🎖️ My Milestones
+### <img src="assets/icons/medal.svg" width="24" height="24" align="absmiddle" alt="" /> My Milestones
 
-| 🏅 | Achievement |
+| | Achievement |
 |:--:|:--|
-| 🌟 | **29 repositories** built and counting |
-| 🚀 | Shipped POS, booking, printing, and mental-wellness apps |
-| 🤖 | Built a custom language model (Insight Sight Kathie) |
-| 🎬 | Video editor creating real news graphics and campaign videos |
-| 🧠 | Experimenting with voice AI, local LLMs, and image-to-3D |
-| 🔥 | Pushing commits regularly, even this week! |
+| <img src="assets/icons/star.svg" width="20" height="20" align="absmiddle" alt="" /> | **29 repositories** built and counting |
+| <img src="assets/icons/zap.svg" width="20" height="20" align="absmiddle" alt="" /> | Shipped POS, booking, printing, and mental-wellness apps |
+| <img src="assets/icons/bot.svg" width="20" height="20" align="absmiddle" alt="" /> | Built a custom language model (Insight Sight Kathie) |
+| <img src="assets/icons/video.svg" width="20" height="20" align="absmiddle" alt="" /> | Video editor creating real news graphics and campaign videos |
+| <img src="assets/icons/cpu.svg" width="20" height="20" align="absmiddle" alt="" /> | Experimenting with voice AI, local LLMs, and image-to-3D |
+| <img src="assets/icons/activity.svg" width="20" height="20" align="absmiddle" alt="" /> | Pushing commits regularly, even this week |
 
 ---
 
-## 📊 GitHub Stats
+## <img src="assets/icons/chart.svg" width="26" height="26" align="absmiddle" alt="" /> GitHub Stats
 
 <div align="center">
 
@@ -73,7 +71,7 @@
 
 ---
 
-## 📌 Featured Projects
+## <img src="assets/icons/pin.svg" width="26" height="26" align="absmiddle" alt="" /> Featured Projects
 
 <div align="center">
 
@@ -100,7 +98,7 @@
 
 ---
 
-## 💌 Let's Connect
+## <img src="assets/icons/mail.svg" width="26" height="26" align="absmiddle" alt="" /> Let's Connect
 
 <div align="center">
 
@@ -108,7 +106,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=C084FC&center=true&vCenter=true&width=480&lines=Thanks+for+stopping+by!+%F0%9F%92%96;Let's+build+something+cute+together+%F0%9F%8C%B8" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=C084FC&center=true&vCenter=true&width=480&lines=Thanks+for+stopping+by!;Let's+build+something+cute+together" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%" />
 
