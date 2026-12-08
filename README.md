@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:451a03,50:b45309,100:fcd34d&height=200&section=header&text=Hi%2C%20I'm%20Markie!&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dev%20%E2%80%A2%20Video%20Editor%20%E2%80%A2%20AI%20Tinkerer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:451a03,50:b45309,100:fcd34d&height=200&section=header&text=Hi%2C%20I'm%20Markie!&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20AI%20Tinkerer&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://github.com/MarkieTechviber">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=f59e0b&center=true&vCenter=true&width=560&lines=Videographer+%26+Editor;BSIT+Student+%26+Builder;Building+my+own+AI+things;Always+learning%2C+always+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=f59e0b&center=true&vCenter=true&width=560&lines=BSIT+Student+%26+Developer;Building+POS+and+booking+systems;Building+my+own+AI+things;Always+learning%2C+always+shipping" alt="Typing SVG" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=MarkieTechviber&label=Profile%20views&color=f59e0b&style=for-the-badge" alt="views" />
@@ -15,9 +15,8 @@
 
 ## <img src="media/icons/user.svg" width="26" height="26" align="absmiddle" alt="" /> About Me
 
-- <img src="media/icons/video.svg" width="20" height="20" align="absmiddle" alt="" /> Videographer and editor on a campus media team
 - <img src="media/icons/cap.svg" width="20" height="20" align="absmiddle" alt="" /> IT student who loves turning ideas into real projects
-- <img src="media/icons/bot.svg" width="20" height="20" align="absmiddle" alt="" /> Experimenting with AI video, local assistants, and custom models
+- <img src="media/icons/bot.svg" width="20" height="20" align="absmiddle" alt="" /> Experimenting with AI tools, local assistants, and custom models
 - <img src="media/icons/code.svg" width="20" height="20" align="absmiddle" alt="" /> Building apps: POS systems, booking tools, portfolios, and more
 - <img src="media/icons/heart.svg" width="20" height="20" align="absmiddle" alt="" /> Fun fact: I name my AI projects after people I care about
 
@@ -48,7 +47,6 @@
 | <img src="media/icons/star.svg" width="20" height="20" align="absmiddle" alt="" /> | **29 repositories** built and counting |
 | <img src="media/icons/zap.svg" width="20" height="20" align="absmiddle" alt="" /> | Shipped POS, booking, printing, and study apps |
 | <img src="media/icons/bot.svg" width="20" height="20" align="absmiddle" alt="" /> | Built a custom language model (Insight Sight Kathie) |
-| <img src="media/icons/video.svg" width="20" height="20" align="absmiddle" alt="" /> | Video editor creating real news graphics and campaign videos |
 | <img src="media/icons/cpu.svg" width="20" height="20" align="absmiddle" alt="" /> | Experimenting with voice AI, local LLMs, and image-to-3D |
 | <img src="media/icons/activity.svg" width="20" height="20" align="absmiddle" alt="" /> | Pushing commits regularly, even this week |
 
