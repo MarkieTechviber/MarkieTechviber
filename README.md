@@ -26,7 +26,9 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,c,git,github,vercel,railway,claude&theme=light" alt="skills" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,c,git,github,vercel&theme=light" alt="skills" />
+
+<img src="https://img.shields.io/badge/Claude-D97706?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 
 <br/>
 
