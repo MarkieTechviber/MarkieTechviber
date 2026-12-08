@@ -13,17 +13,17 @@
 
 ---
 
-## <img src="assets/icons/user.svg" width="26" height="26" align="absmiddle" alt="" /> About Me
+## <img src="assets/icons/user.svg?v=2" width="26" height="26" align="absmiddle" alt="" /> About Me
 
-- <img src="assets/icons/video.svg" width="20" height="20" align="absmiddle" alt="" /> Videographer and editor on a campus media team
-- <img src="assets/icons/cap.svg" width="20" height="20" align="absmiddle" alt="" /> IT student who loves turning ideas into real projects
-- <img src="assets/icons/bot.svg" width="20" height="20" align="absmiddle" alt="" /> Experimenting with AI video, local assistants, and custom models
-- <img src="assets/icons/code.svg" width="20" height="20" align="absmiddle" alt="" /> Building apps: POS systems, booking tools, portfolios, and more
-- <img src="assets/icons/heart.svg" width="20" height="20" align="absmiddle" alt="" /> Fun fact: I name my AI projects after people I care about
+- <img src="assets/icons/video.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> Videographer and editor on a campus media team
+- <img src="assets/icons/cap.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> IT student who loves turning ideas into real projects
+- <img src="assets/icons/bot.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> Experimenting with AI video, local assistants, and custom models
+- <img src="assets/icons/code.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> Building apps: POS systems, booking tools, portfolios, and more
+- <img src="assets/icons/heart.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> Fun fact: I name my AI projects after people I care about
 
 ---
 
-## <img src="assets/icons/layers.svg" width="26" height="26" align="absmiddle" alt="" /> Tech Stack
+## <img src="assets/icons/layers.svg?v=2" width="26" height="26" align="absmiddle" alt="" /> Tech Stack
 
 <div align="center">
 
@@ -33,7 +33,7 @@
 
 ---
 
-## <img src="assets/icons/trophy.svg" width="26" height="26" align="absmiddle" alt="" /> Achievements
+## <img src="assets/icons/trophy.svg?v=2" width="26" height="26" align="absmiddle" alt="" /> Achievements
 
 <div align="center">
 
@@ -43,20 +43,20 @@
 
 </div>
 
-### <img src="assets/icons/medal.svg" width="24" height="24" align="absmiddle" alt="" /> My Milestones
+### <img src="assets/icons/medal.svg?v=2" width="24" height="24" align="absmiddle" alt="" /> My Milestones
 
 | | Achievement |
 |:--:|:--|
-| <img src="assets/icons/star.svg" width="20" height="20" align="absmiddle" alt="" /> | **29 repositories** built and counting |
-| <img src="assets/icons/zap.svg" width="20" height="20" align="absmiddle" alt="" /> | Shipped POS, booking, printing, and mental-wellness apps |
-| <img src="assets/icons/bot.svg" width="20" height="20" align="absmiddle" alt="" /> | Built a custom language model (Insight Sight Kathie) |
-| <img src="assets/icons/video.svg" width="20" height="20" align="absmiddle" alt="" /> | Video editor creating real news graphics and campaign videos |
-| <img src="assets/icons/cpu.svg" width="20" height="20" align="absmiddle" alt="" /> | Experimenting with voice AI, local LLMs, and image-to-3D |
-| <img src="assets/icons/activity.svg" width="20" height="20" align="absmiddle" alt="" /> | Pushing commits regularly, even this week |
+| <img src="assets/icons/star.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> | **29 repositories** built and counting |
+| <img src="assets/icons/zap.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> | Shipped POS, booking, printing, and mental-wellness apps |
+| <img src="assets/icons/bot.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> | Built a custom language model (Insight Sight Kathie) |
+| <img src="assets/icons/video.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> | Video editor creating real news graphics and campaign videos |
+| <img src="assets/icons/cpu.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> | Experimenting with voice AI, local LLMs, and image-to-3D |
+| <img src="assets/icons/activity.svg?v=2" width="20" height="20" align="absmiddle" alt="" /> | Pushing commits regularly, even this week |
 
 ---
 
-## <img src="assets/icons/chart.svg" width="26" height="26" align="absmiddle" alt="" /> GitHub Stats
+## <img src="assets/icons/chart.svg?v=2" width="26" height="26" align="absmiddle" alt="" /> GitHub Stats
 
 <div align="center">
 
@@ -71,7 +71,7 @@
 
 ---
 
-## <img src="assets/icons/pin.svg" width="26" height="26" align="absmiddle" alt="" /> Featured Projects
+## <img src="assets/icons/pin.svg?v=2" width="26" height="26" align="absmiddle" alt="" /> Featured Projects
 
 <div align="center">
 
@@ -98,7 +98,7 @@
 
 ---
 
-## <img src="assets/icons/mail.svg" width="26" height="26" align="absmiddle" alt="" /> Let's Connect
+## <img src="assets/icons/mail.svg?v=2" width="26" height="26" align="absmiddle" alt="" /> Let's Connect
 
 <div align="center">
 
