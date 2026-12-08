@@ -56,29 +56,18 @@
 
 ## <img src="assets/blue/chart.svg" width="26" height="26" align="absmiddle" alt="" /> GitHub Stats
 
-<div align="center">
-
-<img src="assets/cards/stats.svg" alt="stats" width="49%" />
-<img src="assets/cards/langs.svg" alt="top languages" width="49%" />
-
-<img src="https://streak-stats.demolab.com?user=MarkieTechviber&theme=tokyonight&hide_border=true" alt="streak" />
-
-
-</div>
+<img src="assets/cards/stats.svg" alt="23 public repositories, 14 languages, 344 contributions, 6 day longest streak, and language breakdown" width="100%" />
 
 ---
 
 ## <img src="assets/blue/pin.svg" width="26" height="26" align="absmiddle" alt="" /> Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/MarkieTechviber/amaya"><img src="assets/cards/amaya.svg" alt="amaya" width="49%" /></a>
-<a href="https://github.com/MarkieTechviber/Real-Quick-POS"><img src="assets/cards/Real-Quick-POS.svg" alt="Real-Quick-POS" width="49%" /></a>
-<a href="https://github.com/MarkieTechviber/MindCare"><img src="assets/cards/MindCare.svg" alt="MindCare" width="49%" /></a>
-<a href="https://github.com/MarkieTechviber/BOOKING-AMO"><img src="assets/cards/BOOKING-AMO.svg" alt="BOOKING-AMO" width="49%" /></a>
-<a href="https://github.com/MarkieTechviber/Hazy-AI-Personalized-Local-Assistant"><img src="assets/cards/Hazy-AI-Personalized-Local-Assistant.svg" alt="Hazy-AI-Personalized-Local-Assistant" width="49%" /></a>
-<a href="https://github.com/MarkieTechviber/BrainDeck"><img src="assets/cards/BrainDeck.svg" alt="BrainDeck" width="49%" /></a>
-</div>
+<a href="https://github.com/MarkieTechviber/amaya"><img src="assets/projects/01.svg" alt="amaya" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/Real-Quick-POS"><img src="assets/projects/02.svg" alt="Real-Quick-POS" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/BOOKING-AMO"><img src="assets/projects/03.svg" alt="BOOKING-AMO" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/BrainDeck"><img src="assets/projects/04.svg" alt="BrainDeck" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/Hazy-AI-Personalized-Local-Assistant"><img src="assets/projects/05.svg" alt="Hazy" width="100%" /></a>
+<a href="https://github.com/MarkieTechviber/TO-DO-LIST-FOR-BEGGINER"><img src="assets/projects/06.svg" alt="TO-DO-LIST-FOR-BEGGINER" width="100%" /></a>
 
 ---
 
