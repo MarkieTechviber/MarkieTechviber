@@ -56,7 +56,7 @@
 
 ## <img src="assets/blue/chart.svg" width="26" height="26" align="absmiddle" alt="" /> GitHub Stats
 
-<img src="assets/cards/stats.svg" alt="23 public repositories, 14 languages, 344 contributions, 6 day longest streak, and language breakdown" width="100%" />
+<img src="assets/stats/overview.svg" alt="23 public repositories, 14 languages, 344 contributions, 6 day longest streak, and language breakdown" width="100%" />
 
 ---
 
