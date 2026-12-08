@@ -26,7 +26,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,c,git,github,vercel,railway&theme=light" alt="skills" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,c,git,github,vercel,railway,claude&theme=light" alt="skills" />
 
 <br/>
 
