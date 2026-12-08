@@ -30,7 +30,7 @@
 
 <br/>
 
-<img src="media/badges/kathie.svg" alt="Kathie, AI pair programmer" height="40" />
+<img src="https://img.shields.io/badge/Claude-f59e0b?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 
 </div>
 
